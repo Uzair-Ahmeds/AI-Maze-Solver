@@ -1,0 +1,23 @@
+.app-header {
+  width: 100%;
+  padding: 15px 20px;
+  text-align: center;
+  background: #1f1f1f;
+  border-bottom: 1px solid #333;
+  color: #eee;
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  font-weight: 600;
+  color: #eee;
+  text-shadow: none;
+}
+
+.app-header .instructions {
+  margin-top: 5px;
+  font-size: 0.9em;
+  color: #888;
+}
